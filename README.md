@@ -23,31 +23,31 @@
 <tr>
 <td width="44%" valign="top">
 
-**[roy-toolkit](https://github.com/rp-long/roy-toolkit)**
+**[roystack](https://github.com/roypun/roystack)**
 
 日常工作實測過的 AI Agent Skills、不寫程式也能用的 AI Evals 測試表，以及 Data、Workflow、AI 導入前檢查清單。適合剛開始把 AI 接進 Notion 的個人與小團隊。
 
-[![Stars](https://img.shields.io/github/stars/rp-long/roy-toolkit?style=flat-square&logo=github&label=stars&color=2D3E50)](https://github.com/rp-long/roy-toolkit/stargazers)
+[![Stars](https://img.shields.io/github/stars/roypun/roystack?style=flat-square&logo=github&label=stars&color=2D3E50)](https://github.com/roypun/roystack/stargazers)
 
 </td>
 <td width="56%">
-<a href="https://github.com/rp-long/roy-toolkit"><img src="assets/roy-toolkit-card.png" alt="roy-toolkit" width="100%"></a>
+<a href="https://github.com/roypun/roystack"><img src="assets/roystack-card.png" alt="roystack" width="100%"></a>
 </td>
 </tr>
 <tr>
 <td width="44%" valign="top">
 
-**[notion-soul-starter](https://github.com/rp-long/notion-soul-starter)**
+**[notion-soul-starter](https://github.com/roypun/notion-soul-starter)**
 
 放在 Notion 的一頁 AI 工作說明書（Soul）起步包。內含中英雙語空白範本、填寫範例、回歸檢查案例，以及自動幫你檢視 Soul 頁的 `soul-setup-reviewer` Skill。
 
-[![Stars](https://img.shields.io/github/stars/rp-long/notion-soul-starter?style=flat-square&logo=github&label=stars&color=2D3E50)](https://github.com/rp-long/notion-soul-starter/stargazers)
+[![Stars](https://img.shields.io/github/stars/roypun/notion-soul-starter?style=flat-square&logo=github&label=stars&color=2D3E50)](https://github.com/roypun/notion-soul-starter/stargazers)
 
 [閱讀完整介紹文章](https://roypun.com/pstack-notion-soul/?utm_source=github&utm_medium=profile)
 
 </td>
 <td width="56%">
-<a href="https://github.com/rp-long/notion-soul-starter"><img src="assets/notion-soul-starter-card.png" alt="notion-soul-starter" width="100%"></a>
+<a href="https://github.com/roypun/notion-soul-starter"><img src="assets/notion-soul-starter-card.png" alt="notion-soul-starter" width="100%"></a>
 </td>
 </tr>
 </table>
