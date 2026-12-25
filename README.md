@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Roy Pun 潘朗聰 | Notion × AI Public Toolkit" width="100%">
+  <img src="assets/banner.png" alt="Roy Pun | Notion × AI Public Toolkit" width="100%">
 </p>
 
-你好，我是 **Roy Pun（潘朗聰）**，香港認證 Notion 顧問（Notion Certified Admin &amp; Service Specialist）及 AI 工作流程導師。
+你好，我是 **Roy Pun**，香港認證 Notion 顧問（Notion Certified Admin &amp; Service Specialist）及 AI 工作流程導師。
 
 我平時幫個人和小團隊把 Notion 和 AI 接上實際工作，這個 GitHub 用來公開分享我日常用過、驗證過的 AI Agent Skills、工作流檢查清單與範本。全部按 MIT 或標明條款開放，歡迎拿去改寫成適合你自己的版本。
 
@@ -25,7 +25,7 @@
 
 **[roystack](https://github.com/roypun/roystack)**
 
-日常工作實測過的 AI Agent Skills、不寫程式也能用的 AI Evals 測試表，以及 Data、Workflow、AI 導入前檢查清單。適合剛開始把 AI 接進 Notion 的個人與小團隊。
+日常工作實測過的 6 個 AI Agent Skills（含香港繁中／廣東話去 AI 味、Notion 系統架構審查、Skill 瘦身、會議整理與證據式週復盤）、不寫程式也能用的 AI Evals 測試表，以及 5 份 Notion 與 AI 檢查清單。
 
 [![Stars](https://img.shields.io/github/stars/roypun/roystack?style=flat-square&logo=github&label=stars&color=2D3E50)](https://github.com/roypun/roystack/stargazers)
 
