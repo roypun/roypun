@@ -25,7 +25,7 @@
 
 **[roystack](https://github.com/roypun/roystack)**
 
-日常工作實測過的 6 個 AI Agent Skills（含香港繁中／廣東話去 AI 味、Notion 系統架構審查、Skill 瘦身、會議整理與證據式週復盤）、不寫程式也能用的 AI Evals 測試表，以及 5 份 Notion 與 AI 檢查清單。
+下載即用的 **Notion × AI 起步包＋日常 AI 實用 Skills**。收錄 4 個 Notion × AI 核心 Skills、2 個日常通用 AI Skills（香港繁中／廣東話去 AI 味與 Skill 體檢）、2 份範本及 6 份工作流檢查清單，全部附 Pass/Fail Evals。
 
 [![Stars](https://img.shields.io/github/stars/roypun/roystack?style=flat-square&logo=github&label=stars&color=2D3E50)](https://github.com/roypun/roystack/stargazers)
 
