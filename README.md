@@ -25,7 +25,7 @@
 
 **[roystack](https://github.com/roypun/roystack)**
 
-Notion × AI 四步工作循環起步包（Design -> Capture -> Review -> Evolve）。收錄 5 個互相銜接的 Notion × AI Skills（全附 Pass/Fail Evals）、無程式 AI Evals 測試表及 6 份系統檢查清單。
+Notion × AI 實戰 Skills 起步包（Design -> Capture &amp; Act -> Review -> Evolve）。收錄 8 個我真正在用的 Notion × AI Skills（全附 Pass/Fail Evals）、工作原則、無程式 AI Evals 測試表及 6 份系統檢查清單。
 
 [![Stars](https://img.shields.io/github/stars/roypun/roystack?style=flat-square&logo=github&label=stars&color=2D3E50)](https://github.com/roypun/roystack/stargazers)
 
