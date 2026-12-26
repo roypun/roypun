@@ -25,13 +25,27 @@
 
 **[roystack](https://github.com/roypun/roystack)**
 
-下載即用的 **Notion × AI 起步包＋日常 AI 實用 Skills**。收錄 4 個 Notion × AI 核心 Skills、2 個日常通用 AI Skills（香港繁中／廣東話去 AI 味與 Skill 體檢）、2 份範本及 6 份工作流檢查清單，全部附 Pass/Fail Evals。
+Notion × AI 四步工作循環起步包（Design -> Capture -> Review -> Evolve）。收錄 5 個互相銜接的 Notion × AI Skills（全附 Pass/Fail Evals）、無程式 AI Evals 測試表及 6 份系統檢查清單。
 
 [![Stars](https://img.shields.io/github/stars/roypun/roystack?style=flat-square&logo=github&label=stars&color=2D3E50)](https://github.com/roypun/roystack/stargazers)
 
 </td>
 <td width="56%">
 <a href="https://github.com/roypun/roystack"><img src="assets/roystack-card.png" alt="roystack" width="100%"></a>
+</td>
+</tr>
+<tr>
+<td width="44%" valign="top">
+
+**[hk-cantonese-unslop](https://github.com/roypun/hk-cantonese-unslop)**
+
+專門針對香港書面繁體中文與廣東話口語的去 AI 味 Skill。內附 CanCLID 粵語正字表、香港 AI 禁用詞對照表、個人寫作風格範本與 4 組 Pass/Fail Evals（不限 Notion 使用）。
+
+[![Stars](https://img.shields.io/github/stars/roypun/hk-cantonese-unslop?style=flat-square&logo=github&label=stars&color=2D3E50)](https://github.com/roypun/hk-cantonese-unslop/stargazers)
+
+</td>
+<td width="56%">
+<a href="https://github.com/roypun/hk-cantonese-unslop"><img src="assets/hk-cantonese-unslop-card.png" alt="hk-cantonese-unslop" width="100%"></a>
 </td>
 </tr>
 <tr>
