@@ -91,11 +91,11 @@ Notion × AI 實戰 Skills 起步包（Design -> Capture &amp; Act -> Review -> 
 <td valign="top">
 
 <!-- BLOG-POST-LIST:START -->
+- [Notion Business 方案值得嗎？撇除 Notion AI，先看這 5 個升級理由（2027）](https://roypun.com/notion-business-plan/?utm_source=github&utm_medium=profile) (2026-12-29)
 - [AI 導入前先做甚麼？用 Data、Workflow、AI 三角檢查第一步](https://roypun.com/ai-adoption-data-workflow/?utm_source=github&utm_medium=profile) (2026-12-25)
 - [AI Evals 是甚麼？不寫程式，也能分辨 AI 變好還是變差](https://roypun.com/what-are-ai-evals/?utm_source=github&utm_medium=profile) (2026-12-24)
 - [Notion Obsidian 比較：有 Obsidian 加 GitHub，為何我仍用 Notion？（2026）](https://roypun.com/notion-vs-obsidian/?utm_source=github&utm_medium=profile) (2026-12-23)
 - [pstack 教學：不懂寫程式的 Notion 用家，如何配合 Notion Soul 擁有一位口袋資深工程師](https://roypun.com/pstack-notion-soul/?utm_source=github&utm_medium=profile) (2026-12-22)
-- [T3 Code 配 Grok Bot：我現在怎樣分工四個 AI 訂閱，Notion 又放在哪一層](https://roypun.com/t3-code-grok-bot-setup/?utm_source=github&utm_medium=profile) (2026-12-22)
 <!-- BLOG-POST-LIST:END -->
 
 </td>
