@@ -91,11 +91,11 @@ Notion × AI 實戰 Skills 起步包（Design -> Capture &amp; Act -> Review -> 
 <td valign="top">
 
 <!-- BLOG-POST-LIST:START -->
+- [香港公司可以用哪些 AI 工具？Copilot、Gemini、Notion AI 比較](https://roypun.com/ai-tools-hong-kong-companies/?utm_source=github&utm_medium=profile) (2026-12-30)
+- [不用再幫 AI 傳話：讓 Grok Bot 和 T3 Code 直接對話](https://roypun.com/grok-bot-webhook-t3-code/?utm_source=github&utm_medium=profile) (2026-12-30)
+- [AI 成熟度怎樣看？拆解 Grok University 五個階段與 7 大持久 AI 技能](https://roypun.com/ai-maturity-durable-skills/?utm_source=github&utm_medium=profile) (2026-12-29)
 - [Notion Business 方案值得嗎？撇除 Notion AI，先看這 5 個升級理由（2027）](https://roypun.com/notion-business-plan/?utm_source=github&utm_medium=profile) (2026-12-29)
-- [AI 導入前先做甚麼？用 Data、Workflow、AI 三角檢查第一步](https://roypun.com/ai-adoption-data-workflow/?utm_source=github&utm_medium=profile) (2026-12-25)
-- [AI Evals 是甚麼？不寫程式，也能分辨 AI 變好還是變差](https://roypun.com/what-are-ai-evals/?utm_source=github&utm_medium=profile) (2026-12-24)
-- [Notion Obsidian 比較：有 Obsidian 加 GitHub，為何我仍用 Notion？（2026）](https://roypun.com/notion-vs-obsidian/?utm_source=github&utm_medium=profile) (2026-12-23)
-- [pstack 教學：不懂寫程式的 Notion 用家，如何配合 Notion Soul 擁有一位口袋資深工程師](https://roypun.com/pstack-notion-soul/?utm_source=github&utm_medium=profile) (2026-12-22)
+- [Notion 記憶宮殿：你的 Notion，就是你的內心世界](https://roypun.com/notion-memory-palace/?utm_source=github&utm_medium=profile) (2026-12-29)
 <!-- BLOG-POST-LIST:END -->
 
 </td>
