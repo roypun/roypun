@@ -91,11 +91,11 @@ Notion × AI 實戰 Skills 起步包（Design -> Capture &amp; Act -> Review -> 
 <td valign="top">
 
 <!-- BLOG-POST-LIST:START -->
+- [AI 記憶管理：我用 Notion 測試 Codex 和 Grok Bot，答對了還要查甚麼？](https://roypun.com/ai-memory-retrieval/?utm_source=github&utm_medium=profile) (2027-01-02)
 - [Notion 2026 更新回顧：我最喜歡的 10 個新功能，新一年先試哪一個？](https://roypun.com/notion-updates-2026/?utm_source=github&utm_medium=profile) (2027-01-01)
 - [香港公司可以用哪些 AI 工具？Copilot、Gemini、Notion AI 比較](https://roypun.com/ai-tools-hong-kong-companies/?utm_source=github&utm_medium=profile) (2026-12-30)
 - [不用再幫 AI 傳話：讓 Grok Bot 和 T3 Code 直接對話](https://roypun.com/grok-bot-webhook-t3-code/?utm_source=github&utm_medium=profile) (2026-12-30)
 - [AI 成熟度怎樣看？拆解 Grok University 五個階段與 7 大持久 AI 技能](https://roypun.com/ai-maturity-durable-skills/?utm_source=github&utm_medium=profile) (2026-12-29)
-- [Notion Business 方案值得嗎？撇除 Notion AI，先看這 5 個升級理由（2027）](https://roypun.com/notion-business-plan/?utm_source=github&utm_medium=profile) (2026-12-29)
 <!-- BLOG-POST-LIST:END -->
 
 </td>
